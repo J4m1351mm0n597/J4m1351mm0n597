@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi everyone, I'm J4m1351mm0n597 ✌️
 
-<!--
-**J4m1351mm0n597/J4m1351mm0n597** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · English & Norwegian speaker
 
-Here are some ideas to get you started:
+> Embedded systems developer | Python & Django. Building a game engine. 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly CSS, developer tooling and testing.
+
+**Which languages do you speak?**
+Speaks Turkish & Mandarin.
+
+**What do you do?**
+I'm a game developer. Thinking in code. Based in Seoul.
+
+**What are you working on right now?**
+Building a Rust rewrite of something; Learning C# and C++.
+
+**What do you work with?**
+Java, SQL, Rust & WebAssembly, Java & Kotlin, Julia.
